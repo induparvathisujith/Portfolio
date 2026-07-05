@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+  <!-- Primary SEO -->
+  <title>Indu Parvathi Sujith | Computational Biology & Bioinformatics Portfolio</title>
+  <meta name="description" content="Computational Biology student specializing in Bioinformatics, Python, Data Analytics, and Machine Learning. Portfolio showcasing projects in protein structure analysis and biological data science.">
+  <meta name="keywords" content="Computational Biology, Bioinformatics, Python Developer, Data Analytics, Machine Learning, Indu Parvathi Sujith">
+  <meta name="author" content="Indu Parvathi Sujith">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://yourusername.github.io/portfolio/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Indu Parvathi Sujith | Computational Biology Portfolio">
+  <meta property="og:description" content="Computational Biology student | Bioinformatics | Python | Data Analytics | Machine Learning">
+  <meta property="og:url" content="https://yourusername.github.io/portfolio/">
+  <meta property="og:image" content="assets/images/og-image.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Indu Parvathi Sujith | Computational Biology Portfolio">
+  <meta name="twitter:description" content="Bioinformatics enthusiast building practical solutions at the intersection of biology and data science.">
+  <meta name="twitter:image" content="assets/images/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+  <!-- AOS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Indu Parvathi Sujith",
+    "jobTitle": "Computational Biology Student",
+    "description": "Bioinformatics enthusiast, Python developer, and aspiring computational biologist.",
+    "url": "https://yourusername.github.io/portfolio/",
+    "sameAs": [
+      "https://linkedin.com/in/your-profile",
+      "https://github.com/your-username"
+    ],
+    "knowsAbout": ["Bioinformatics", "Python", "Machine Learning", "Data Analytics", "Computational Biology"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <p class="loader-text">Loading Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress" class="scroll-progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-label="Page scroll progress"></div>
+
+  <!-- Skip Link (Accessibility) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation -->
+  <header>
+    <nav id="navbar" class="navbar navbar-expand-lg fixed-top glass-nav" aria-label="Main navigation">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">IPS<span class="text-accent">.</span></a>
+
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+          aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+            <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#timeline">Timeline</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            <li class="nav-item">
+              <button id="theme-toggle" class="btn btn-theme" aria-label="Toggle dark mode" aria-pressed="false">
+                <i class="bi bi-moon-stars-fill" aria-hidden="true"></i>
+              </button>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section position-relative">
+      <div id="particles-js" aria-hidden="true"></div>
+      <div class="hero-gradient"></div>
+
+      <div class="container hero-content">
+        <div class="row align-items-center min-vh-100 py-5">
+          <div class="col-lg-7" data-aos="fade-right" data-aos-duration="800">
+            <p class="hero-greeting mb-2">Hello, I'm</p>
+            <h1 class="hero-name mb-3">Indu Parvathi Sujith</h1>
+            <h2 class="hero-role mb-4">
+              <span id="typed-text" aria-live="polite"></span>
+              <span class="typed-cursor" aria-hidden="true">|</span>
+            </h2>
+
+            <p class="hero-bio mb-4">
+              I am a Computational Biology student with a strong interest in Bioinformatics, Python Programming,
+              Data Analytics, Machine Learning, and Software Development. I enjoy applying computational methods
+              to solve biological problems and building practical software solutions.
+            </p>
+
+            <div class="hero-buttons d-flex flex-wrap gap-3 mb-4">
+              <a href="assets/resume/resume.pdf" class="btn btn-primary-custom" download aria-label="Download resume PDF">
+                <i class="bi bi-download me-2" aria-hidden="true"></i>Download Resume
+              </a>
+              <a href="#projects" class="btn btn-outline-custom">View Projects</a>
+              <a href="#contact" class="btn btn-secondary-custom">Contact Me</a>
+            </div>
+
+            <div class="social-links d-flex gap-3" aria-label="Social media links">
+              <a href="https://linkedin.com/in/your-profile" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <i class="bi bi-linkedin" aria-hidden="true"></i>
+              </a>
+              <a href="https://github.com/your-username" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <i class="bi bi-github" aria-hidden="true"></i>
+              </a>
+              <a href="mailto:your.email@example.com" aria-label="Send email">
+                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-5 text-center mt-5 mt-lg-0" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+            <div class="profile-wrapper">
+              <div class="profile-ring"></div>
+              <img
+                src="assets/images/profile-placeholder.svg"
+                alt="Portrait of Indu Parvathi Sujith"
+                class="profile-image"
+                width="320"
+                height="320"
+                loading="eager"
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <span class="section-tag">About Me</span>
+          <h2 class="section-title">Passionate About Computational Biology</h2>
+        </div>
+
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="glass-card p-4 p-lg-5">
+              <p>
+                I am a Computational Biology student with a strong interest in Bioinformatics, Python Programming,
+                Data Analytics, Machine Learning, and Software Development.
+              </p>
+              <p>
+                I enjoy applying computational methods to solve biological problems, analyzing biological datasets,
+                and building practical software solutions.
+              </p>
+              <p class="mb-0">
+                My goal is to contribute to innovative research and technology at the intersection of biology,
+                data science, and software engineering while continuously learning emerging computational techniques.
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left">
+            <div class="row g-4">
+              <div class="col-6">
+                <div class="stat-card glass-card text-center p-4">
+                  <div class="stat-icon mb-3"><i class="bi bi-diagram-3" aria-hidden="true"></i></div>
+                  <h3 class="stat-number" data-count="5">0</h3>
+                  <p class="stat-label mb-0">Projects in Docking & Protein Analysis</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card glass-card text-center p-4">
+                  <div class="stat-icon mb-3"><i class="bi bi-mortarboard" aria-hidden="true"></i></div>
+                  <h3 class="stat-number" data-count="9.2" data-decimal="true">0</h3>
+                  <p class="stat-label mb-0">CGPA</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card glass-card text-center p-4">
+                  <div class="stat-icon mb-3"><i class="bi bi-code-slash" aria-hidden="true"></i></div>
+                  <h3 class="stat-number" data-count="10">0</h3>
+                  <p class="stat-label mb-0">Technologies Learned</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card glass-card text-center p-4">
+                  <div class="stat-icon mb-3"><i class="bi bi-award" aria-hidden="true"></i></div>
+                  <h3 class="stat-number" data-count="3">0</h3>
+                  <p class="stat-label mb-0">Certifications</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section-padding bg-section">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">Technical & Soft Skills</h2>
+        </div>
+
+        <div class="row g-4">
+          <!-- Programming -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+            <div class="skill-card glass-card h-100 p-4">
+              <h3 class="skill-category"><i class="bi bi-braces me-2"></i>Programming</h3>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between"><span>Python</span><span>90%</span></div>
+                <div class="progress-bar-custom"><div class="progress-fill" data-width="90"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bioinformatics -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-card glass-card h-100 p-4">
+              <h3 class="skill-category"><i class="bi bi-dna me-2"></i>Bioinformatics & Computational Biology</h3>
+              <ul class="skill-list">
+                <li>Sequence Analysis</li>
+                <li>Genomics</li>
+                <li>Biological Data Analysis</li>
+                <li>NCBI Tools</li>
+                <li>BLAST</li>
+                <li>Multiple Sequence Alignment</li>
+              </ul>
+              <div class="skill-item mt-3">
+                <div class="d-flex justify-content-between"><span>Proficiency</span><span>85%</span></div>
+                <div class="progress-bar-custom"><div class="progress-fill" data-width="85"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Database -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-card glass-card h-100 p-4">
+              <h3 class="skill-category"><i class="bi bi-database me-2"></i>Database</h3>
+              <div class="skill-item">
+                <div class="d-flex justify-content-between"><span>MySQL</span><span>75%</span></div>
+                <div class="progress-bar-custom"><div class="progress-fill" data-width="75"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Data Analytics -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
+            <div class="skill-card glass-card h-100 p-4">
+              <h3 class="skill-category"><i class="bi bi-bar-chart-line me-2"></i>Data Analytics</h3>
+              <ul class="skill-list">
+                <li>Pandas</li>
+                <li>NumPy</li>
+                <li>Excel</li>
+                <li>Power BI</li>
+                <li>Matplotlib</li>
+                <li>Seaborn</li>
+              </ul>
+              <div class="skill-item mt-3">
+                <div class="d-flex justify-content-between"><span>Proficiency</span><span>88%</span></div>
+                <div class="progress-bar-custom"><div class="progress-fill" data-width="88"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Machine Learning -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="skill-card glass-card h-100 p-4">
+              <h3 class="skill-category"><i class="bi bi-cpu me-2"></i>Machine Learning</h3>
+              <ul class="skill-list">
+                <li>Scikit-Learn</li>
+                <li>Data Preprocessing</li>
+                <li>Model Evaluation</li>
+              </ul>
+              <div class="skill-item mt-3">
+                <div class="d-flex justify-content-between"><span>Proficiency</span><span>80%</span></div>
+                <div class="progress-bar-custom"><div class="progress-fill" data-width="80"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Soft Skills -->
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="skill-card glass-card h-100 p-4">
+              <h3 class="skill-category"><i class="bi bi-people me-2"></i>Soft Skills</h3>
+              <div class="soft-skills">
+                <span class="skill-badge">Communication</span>
+                <span class="skill-badge">Leadership</span>
+                <span class="skill-badge">Teamwork</span>
+                <span class="skill-badge">Public Speaking</span>
+                <span class="skill-badge">Problem Solving</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4" data-aos="fade-up">
+            <article class="project-card glass-card h-100">
+              <div class="project-img-placeholder" role="img" aria-label="Molecular docking project screenshot placeholder">
+                <i class="bi bi-diagram-3" aria-hidden="true"></i>
+              </div>
+              <div class="p-4">
+                <h3 class="project-title">Protein-Ligand Docking Analysis</h3>
+                <p class="project-desc">Computational docking study analyzing protein-ligand interactions using AutoDock Vina.</p>
+                <div class="project-tags">
+                  <span>Python</span><span>Bioinformatics</span><span>PyMOL</span>
+                </div>
+                <div class="project-links mt-3">
+                  <a href="#" aria-label="View project on GitHub"><i class="bi bi-github"></i></a>
+                  <a href="#" aria-label="View live demo"><i class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <article class="project-card glass-card h-100">
+              <div class="project-img-placeholder" role="img" aria-label="Genomics data analysis project placeholder">
+                <i class="bi bi-dna" aria-hidden="true"></i>
+              </div>
+              <div class="p-4">
+                <h3 class="project-title">Genomic Sequence Analysis Pipeline</h3>
+                <p class="project-desc">Automated pipeline for sequence alignment, BLAST searches, and visualization of genomic data.</p>
+                <div class="project-tags">
+                  <span>Python</span><span>BLAST</span><span>Pandas</span>
+                </div>
+                <div class="project-links mt-3">
+                  <a href="#" aria-label="View project on GitHub"><i class="bi bi-github"></i></a>
+                  <a href="#" aria-label="View live demo"><i class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <article class="project-card glass-card h-100">
+              <div class="project-img-placeholder" role="img" aria-label="Machine learning classification project placeholder">
+                <i class="bi bi-cpu" aria-hidden="true"></i>
+              </div>
+              <div class="p-4">
+                <h3 class="project-title">ML-Based Biological Classification</h3>
+                <p class="project-desc">Machine learning model for classifying biological datasets with preprocessing and evaluation metrics.</p>
+                <div class="project-tags">
+                  <span>Scikit-Learn</span><span>NumPy</span><span>Matplotlib</span>
+                </div>
+                <div class="project-links mt-3">
+                  <a href="#" aria-label="View project on GitHub"><i class="bi bi-github"></i></a>
+                  <a href="#" aria-label="View live demo"><i class="bi bi-box-arrow-up-right"></i></a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="section-padding bg-section">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <span class="section-tag">Journey</span>
+          <h2 class="section-title">Education & Experience</h2>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item" data-aos="fade-up">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">2022 – Present</span>
+              <h3>B.Sc. Computational Biology</h3>
+              <p>Pursuing degree with focus on bioinformatics, genomics, and computational methods in biological research.</p>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">2024</span>
+              <h3>Protein Structure Analysis Projects</h3>
+              <p>Completed multiple projects in molecular docking and protein structure visualization.</p>
+            </div>
+          </div>
+          <div class="timeline-item" data-aos="fade-up" data-aos-delay="200">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">2025</span>
+              <h3>Data Analytics & ML Certification</h3>
+              <p>Advanced training in Python data analytics, visualization, and machine learning workflows.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+      <div class="container">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <span class="section-tag">Contact</span>
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">Open to research collaborations, internships, and biotech opportunities.</p>
+        </div>
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8" data-aos="fade-up">
+            <form class="contact-form glass-card p-4 p-lg-5" action="#" method="POST" novalidate>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Full Name</label>
+                  <input type="text" class="form-control custom-input" id="name" name="name" required autocomplete="name">
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control custom-input" id="email" name="email" required autocomplete="email">
+                </div>
+                <div class="col-12">
+                  <label for="subject" class="form-label">Subject</label>
+                  <input type="text" class="form-control custom-input" id="subject" name="subject" required>
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea class="form-control custom-input" id="message" name="message" rows="5" required></textarea>
+                </div>
+                <div class="col-12 text-center">
+                  <button type="submit" class="btn btn-primary-custom px-5">Send Message</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer py-4">
+    <div class="container text-center">
+      <p class="mb-2">&copy; <span id="year"></span> Indu Parvathi Sujith. All rights reserved.</p>
+      <div class="social-links d-flex justify-content-center gap-3">
+        <a href="https://linkedin.com/in/your-profile" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+        <a href="https://github.com/your-username" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a href="mailto:your.email@example.com" aria-label="Email"><i class="bi bi-envelope-fill"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" class="back-to-top" aria-label="Back to top" hidden>
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
